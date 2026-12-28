@@ -14,7 +14,8 @@ Quiz:
 
 ![kilt.jpg](/assets/uploads/kilt.jpg)
 
-Ai bible:  
+Ai bible:   
+My one prompt love letter to gorogoa, based on a bible my friend conjured with his ai on this fine monday.  
 [https://ai-bible-quest.vercel.app/](https://ai-bible-quest.vercel.app/)  
 
 ![og.png](/assets/uploads/og.png)
