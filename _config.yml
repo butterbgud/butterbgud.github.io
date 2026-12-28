@@ -6,7 +6,7 @@ description: >-
 baseurl: ""
 url: "https://butterbgud.github.io"
 github_username:  butterbgud
-
+future: true
 # Minima theme settings
 theme: minima
 plugins:
