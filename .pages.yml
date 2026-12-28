@@ -11,7 +11,7 @@ content:
     fields:
       - { name: layout, type: string, default: post }
       - { name: title, type: string, required: true }
-      - { name: date, type: date, options: { time: true, format: 'yyyy-MM-dd HH:mm:ss '+0200'' } }
+      - { name: date, type: date, options: { time: true, format: "yyyy-MM-dd HH:mm:ss '+0200'" } }
       - { name: categories, type: string, default: petprojects }
       
       - name: body
