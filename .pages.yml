@@ -1,6 +1,7 @@
 media:
   input: assets/uploads
   output: /assets/uploads
+  rename: safe
 content:
   - name: posts
     label: Posts
