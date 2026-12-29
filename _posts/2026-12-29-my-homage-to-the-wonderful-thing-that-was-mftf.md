@@ -6,6 +6,11 @@ categories: petprojects
 ---
 "We were on the verge of greatness. We were this close!"
 
+[Watch the animated explainer](/mftf.html)
+
+![img](/assets/uploads/an.jpg)
+
+Some archival pics:
 ![img](/assets/uploads/m1.jpg)
 
 ![img](/assets/uploads/m2.jpg)
@@ -16,6 +21,4 @@ categories: petprojects
 
 ![img](/assets/uploads/m5.jpg)
 
-[Watch the animated explainer](/mftf.html)
 
-![img](/assets/uploads/an.jpg)
