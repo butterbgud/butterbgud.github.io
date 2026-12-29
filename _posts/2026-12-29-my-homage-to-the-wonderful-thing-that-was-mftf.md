@@ -6,5 +6,7 @@ categories: petprojects
 ---
 "We were on the verge of greatness. We were this close!"
 
-\[Watch the animated explainer\](/mftf.html)
+[Watch the animated explainer](/mftf.html)
+
+
 [https://wikiquiz-two.vercel.app/](https://wikiquiz-two.vercel.app/)
