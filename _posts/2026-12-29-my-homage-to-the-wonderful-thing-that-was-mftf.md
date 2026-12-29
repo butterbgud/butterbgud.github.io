@@ -18,4 +18,4 @@ categories: petprojects
 
 [Watch the animated explainer](/mftf.html)
 
-!\[image.png\](/assets/uploads/an1.jpg)
+!\[image.png\](/assets/uploads/an.jpg)
