@@ -8,3 +8,4 @@ categories: petprojects
 
 [Watch the animated explainer](/mftf.html)
 
+![image.png](/assets/uploads/image-4.png)
