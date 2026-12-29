@@ -12,7 +12,7 @@ categories: petprojects
 
 !\[image.png\](/assets/uploads/m3.jpg)
 
-!\[image.png\](/assets/uploads//m4.jpg)
+!\[image.png\](/assets/uploads/m4.jpg)
 
 !\[image.png\](/assets/uploads/m5.jpg)
 
