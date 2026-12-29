@@ -8,13 +8,13 @@ categories: petprojects
 
 !\[image.png\](/assets/uploads/m1.jpg)
 
-!\[image.png\](/assets/uploads//m2.jpg)
+!\[image.png\](/assets/uploads/m2.jpg)
 
-!\[image.png\](/assets/uploads//m3.jpg)
+!\[image.png\](/assets/uploads/m3.jpg)
 
 !\[image.png\](/assets/uploads//m4.jpg)
 
-!\[image.png\](/assets/uploads//m5.jpg)
+!\[image.png\](/assets/uploads/m5.jpg)
 
 [Watch the animated explainer](/mftf.html)
 
