@@ -8,5 +8,3 @@ categories: petprojects
 
 [Watch the animated explainer](/mftf.html)
 
-
-[https://wikiquiz-two.vercel.app/](https://wikiquiz-two.vercel.app/)
